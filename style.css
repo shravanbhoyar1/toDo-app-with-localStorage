@@ -52,7 +52,7 @@ overflow-y: scroll;
 }
 
 .new-task-input {
-  width: 230px;
+  width: 260px;
   padding: 10px 15px;
   border-radius: 10px;
   border: none;
@@ -65,7 +65,7 @@ overflow-y: scroll;
 }
 .add-btn{
   border: 1px solid #a76b6b;
-  background-color: rgb(64, 155, 111);
+  background-color: rgb(96, 121, 117);
   border-radius: 19px;
   padding: 5px 20px;
   cursor: pointer;
