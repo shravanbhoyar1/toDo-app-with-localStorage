@@ -4,8 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <h1 class="app-heading">ToDo App</h1>
+    <div class="todo-container" id="todo-container">
+    </div>
+
+    <div class="add-todo-container">
+        <input type="text" placeholder="Add a new task" class="new-task-input" id="new-task-input">
+        <button class="add-btn" onclick="addToDo()">Add</button>
+    </div>
+    <script>
+        const todoItems = ["Go to Gym","Buy groceries","finish project"];
+
+        const loadCards = ()=>{
+        const containerElement = document.getElementById("todo-container");
+        containerElement.innerHTML="";
+
+        for(const todoItem of todoItems){
+            containerElement.innerHTML += `
+        <div class="task-item">${todoItem}
+        <img src="delete-icon.png" alt="delete-icon" class="delete-img">
+        </div>`;
+        }
+        }
+        loadCards();
+
+
+        const addToDo = () =>{
+        const newTaskInput = document.getElementById("new-task-input");
+
+        const newToDo = newTaskInput.value;
+        todoItems.push(newToDo);
+        loadCards();
+
+        }
+    </script>
 </body>
 </html>

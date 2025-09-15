@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F1DEC9;
+}
+
+.app-heading {
+  text-align: center;
+  color: #8D7B68;
+}
+
+.delete-img {
+  cursor: pointer;
+}
+
+.delete-img:hover {
+  height: 35px;
+  transition: 0.1ms;
+
+}
+
+.todo-container {
+width: 500px;
+margin: 0 auto;
+}
+
+.task-item {
+  background-color: #D1D8BE;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 13px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  color: #819A91;
+  border: #7F8CAA;
+  box-shadow: 3px 1px 2px 1xp #B87C4C;
+}
+
+.add-todo-container {
+  background-color: #819A91;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.new-task-input {
+  width: 230px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+.new-task-input :hover{
+  border: 2px solid #a76b6b;
+  box-shadow: 1px 2px 0px 1xp #a76b6b;
+}
+.add-btn{
+  border: 1px solid #a76b6b;
+  background-color: rgb(64, 155, 111);
+  border-radius: 19px;
+  padding: 5px 20px;
+  cursor: pointer;
+  margin-left: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.add-btn:hover{
+  box-shadow: 1px 1px 1px #a76b6b;
+}
+
+@media(max-width :700px)
+{
+  .todo-container{
+    width: 90%;
+  }
+  .new-task-input{
+    width: 200px;
+  }
+}
