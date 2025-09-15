@@ -20,8 +20,10 @@ body {
 }
 
 .todo-container {
-width: 500px;
+width: 700px;
 margin: 0 auto;
+height: 240px;
+overflow-y: scroll;
 }
 
 .task-item {
